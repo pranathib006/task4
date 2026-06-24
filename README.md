@@ -101,14 +101,10 @@ Formatted for GitHub README with hashtags:
 
 ---
 
-## 📌  Hashtags to Add When Posting
 
-```
-#DataScience #MachineLearning #NLP #SentimentAnalysis
-#TwitterAnalysis #Python #PowerBI #DataVisualization
-#GamingIndustry #BrandAnalysis #AI #DeepLearning
-#BigData #Analytics #SocialMediaAnalysis #TechBrands
-#ApexLegends #Microsoft #CallOfDuty #MaddenNFL
+### 📢 Hashtags
+
+`#ProdigyInfoTech` `#DataScience` `#PowerBI` `#DataVisualization` `#Internship` `#Task2` `#TitanicEDA` `#EDA` `#SurvivalAnalysis` `#DataAnalytics` `#BusinessIntelligence` `#BTechStudent` `#GitHub`
 ```
 
 ---
