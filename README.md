@@ -11,11 +11,6 @@ Formatted for GitHub README with hashtags:
 
 ---
 
-# Twitter Sentiment Analysis 🐦
-
-#DataScience #MachineLearning #NLP #SentimentAnalysis #TwitterData #Python #DataVisualization #PowerBI
-
----
 
 ## 📊 Sentiment Distribution (Overall)
 
